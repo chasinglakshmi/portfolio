@@ -16030,5 +16030,11 @@
     "netWorth": 193543994.07,
     "xirr": 10.84,
     "dailyReturns": 57430.07
+  },
+  {
+    "date": "2026-11-30",
+    "netWorth": 193909034.64,
+    "xirr": 10.71,
+    "dailyReturns": 56884.33
   }
 ]
